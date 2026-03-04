@@ -15,6 +15,7 @@ import {
   where,
   increment,
   updateDoc,
+  QueryConstraint,
   QueryDocumentSnapshot,
   DocumentData,
 } from 'firebase/firestore';
@@ -75,7 +76,7 @@ export async function searchPosts(
   filters: PostFilters,
   keyword?: string,
 ): Promise<Post[]> {
-  const constraints = [orderBy('timestamp', 'desc'), limit(50)];
+  const constraints: QueryConstraint[] = [orderBy('timestamp', 'desc'), limit(50)];
 
   if (filters.subject) {
     constraints.push(where('subject', '==', filters.subject));
