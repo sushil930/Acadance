@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Acadence Document Camera Scanner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --ios-status-bar-height: 44px;
+            --ios-bottom-inset: 34px;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            overflow: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .camera-overlay {
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(2px);
+        }
+        .cutout {
+            aspect-ratio: 3/4;
+            background: transparent;
+            box-shadow: 0 0 0 1000px rgba(0, 0, 0, 0.5);
+        }
+        .corner-bracket {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            border-color: white;
+            border-width: 3px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="relative h-screen w-screen text-white">
+<div class="absolute inset-0 z-0">
+<img alt="Handwritten notes on wooden desk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg3P9NArsMIkJos4e4SYpgCznkjPdnjynYiPBZEvKidi59WhUVEPTGPQyPie3hnLdcdlKB1tPbpmWTHEfEKKds_K-GcA_Hdh0To77aRXDF1x6tlvJgVAbfka65JICXXrECNSgEJ0OsEwqcL5cBp2eKgffOunfdcjqeVuK59UeeZmlFVOkD2eJj1iLFlPSAkcTydLG4_AyETcO26V-d1OulZAUPaYAJpYMEd7W39xBfn862UXaT0JvJXCz4GCfpJVaoxw3Xvz32_GA"/>
+</div>
+<div class="absolute top-0 left-0 right-0 h-[44px] flex items-center justify-between px-6 z-50">
+<div class="text-[14px] font-semibold">9:41</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[22px]">battery_full</span>
+</div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none">
+<div class="cutout w-[85%] relative">
+<div class="corner-bracket top-0 left-0 border-t-white border-l-white border-b-0 border-r-0"></div>
+<div class="corner-bracket top-0 right-0 border-t-white border-r-white border-b-0 border-l-0"></div>
+<div class="corner-bracket bottom-0 left-0 border-b-white border-l-white border-t-0 border-r-0"></div>
+<div class="corner-bracket bottom-0 right-0 border-b-white border-r-white border-t-0 border-l-0"></div>
+</div>
+</div>
+<div class="absolute top-[44px] left-0 right-0 flex items-center justify-between px-5 pt-4 z-20">
+<button class="w-10 h-10 flex items-center justify-start">
+<span class="material-symbols-outlined text-[28px]">close</span>
+</button>
+<span class="text-[17px] font-medium tracking-wide">Scan Document</span>
+<button class="w-10 h-10 flex items-center justify-end">
+<span class="material-symbols-outlined text-[28px]">flash_auto</span>
+</button>
+</div>
+<div class="absolute bottom-0 left-0 right-0 pb-[calc(var(--ios-bottom-inset)+20px)] px-8 flex items-center justify-between z-20">
+<button class="w-12 h-12 flex items-center justify-center bg-white/10 backdrop-blur-md rounded-full">
+<span class="material-symbols-outlined text-[26px]">flip_camera_ios</span>
+</button>
+<div class="relative flex items-center justify-center">
+<div class="w-[78px] h-[78px] border-[3px] border-white rounded-full flex items-center justify-center">
+<div class="w-[62px] h-[62px] bg-white rounded-full shadow-lg active:scale-95 transition-transform"></div>
+</div>
+</div>
+<button class="w-12 h-12 rounded-lg border-2 border-white overflow-hidden shadow-md">
+<img alt="Gallery" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdFwjptQbrdMvYeFfBWoAttiGRbW9TWURowPQyd_d2TJvuMVBfGkVrHdD24KIzBWG03KIsrZCXyHutg2ROrl9UDldNONpjecGfe0X3Sia8sKILIvS3B4bHrUDf0fvd8tz98B-qJHOgawhg0fuz3qUpSAcGPUDoVCU8Ci85yk_lkM91n0oyPEdNcqf0lBFlvKtkDkU7DnJif6C_OKXAlIZaC_YwQBdp9JCFVx_utebxC5YdXf9vgLkBc8k_RGJsGKbTrXoAyjScHzU"/>
+</button>
+</div>
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1 bg-white/30 rounded-full z-30"></div>
+
+</body></html>

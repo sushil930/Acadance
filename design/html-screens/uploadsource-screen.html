@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Acadence Upload Resource</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --primary-blue: #1565C0;
+            --light-blue-bg: #EEF4FD;
+            --text-main: #212121;
+            --text-secondary: #757575;
+            --amber-accent: #FFB300;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #FFFFFF;
+            color: var(--text-main);
+        }
+        .ios-status-bar {
+            height: 44px;
+            padding: 0 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #FFFFFF;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-active {
+            color: var(--amber-accent);
+        }
+        .nav-inactive {
+            color: #9E9E9E;
+        }
+        input::placeholder, textarea::placeholder {
+            color: #BDBDBD;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col h-screen overflow-hidden">
+<div class="ios-status-bar text-black shrink-0">
+<span class="text-[15px] font-semibold">9:41</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[22px]">battery_full</span>
+</div>
+</div>
+<header class="bg-white border-b border-gray-200 px-4 py-3 shrink-0">
+<div class="flex items-center mb-1">
+<h1 class="text-[20px] font-bold text-[var(--text-main)]">Share Resource</h1>
+</div>
+<p class="text-[13px] text-[var(--text-secondary)]">Help your peers by sharing what you have</p>
+</header>
+<main class="flex-grow overflow-y-auto p-4 space-y-6">
+<div class="border-2 border-dashed border-[var(--primary-blue)] bg-[var(--light-blue-bg)] rounded-xl p-4 flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-red-500 text-[32px]">picture_as_pdf</span>
+</div>
+<div class="flex-grow">
+<p class="text-[14px] font-medium text-[var(--text-main)] truncate max-w-[200px]">Engineering_Maths_PYQ_2024.pdf</p>
+<p class="text-[12px] text-[var(--text-secondary)]">3.2 MB</p>
+</div>
+<button class="text-red-500">
+<span class="material-symbols-outlined">cancel</span>
+</button>
+</div>
+<div class="space-y-4">
+<div class="space-y-1.5">
+<label class="text-[14px] font-medium text-[var(--text-main)]">Resource Title</label>
+<input class="w-full border border-gray-300 rounded-lg px-3 py-3 text-[15px] focus:ring-1 focus:ring-[var(--primary-blue)] focus:border-[var(--primary-blue)] outline-none" placeholder="e.g. Engineering Maths Previous Year Questions" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="text-[14px] font-medium text-[var(--text-main)]">Description</label>
+<textarea class="w-full border border-gray-300 rounded-lg px-3 py-3 text-[15px] focus:ring-1 focus:ring-[var(--primary-blue)] focus:border-[var(--primary-blue)] outline-none resize-none" placeholder="Briefly describe what this resource contains..." rows="4"></textarea>
+</div>
+<div class="space-y-3">
+<div class="relative">
+<label class="absolute -top-2 left-3 bg-white px-1 text-[11px] font-medium text-[var(--text-secondary)]">Subject</label>
+<div class="w-full border border-gray-300 rounded-lg px-3 py-3 text-[15px] flex justify-between items-center">
+<span>Mathematics</span>
+<span class="material-symbols-outlined text-gray-400">expand_more</span>
+</div>
+</div>
+<div class="relative">
+<label class="absolute -top-2 left-3 bg-white px-1 text-[11px] font-medium text-[var(--text-secondary)]">Year</label>
+<div class="w-full border border-gray-300 rounded-lg px-3 py-3 text-[15px] flex justify-between items-center">
+<span>2024</span>
+<span class="material-symbols-outlined text-gray-400">expand_more</span>
+</div>
+</div>
+<div class="relative">
+<label class="absolute -top-2 left-3 bg-white px-1 text-[11px] font-medium text-[var(--text-secondary)]">Resource Type</label>
+<div class="w-full border border-gray-300 rounded-lg px-3 py-2 text-[15px] flex justify-between items-center">
+<div class="bg-[var(--amber-accent)] bg-opacity-15 text-[var(--amber-accent)] px-2.5 py-0.5 rounded-full text-[12px] font-bold">PYQ</div>
+<span class="material-symbols-outlined text-gray-400">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-4 space-y-3">
+<button class="w-full bg-[var(--primary-blue)] text-white py-4 rounded-xl font-bold text-[16px] shadow-md active:opacity-90">
+                Upload to Acadence
+            </button>
+<p class="text-center text-[11px] text-[var(--text-secondary)]">
+                Files are delivered via Cloudinary CDN
+            </p>
+</div>
+</main>
+<nav class="bg-white border-t border-gray-200 h-[84px] flex justify-around items-start pt-3 pb-6 shrink-0">
+<div class="flex flex-col items-center gap-1 nav-inactive">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px]">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 nav-inactive">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px]">Search</span>
+</div>
+<div class="flex flex-col items-center gap-1 nav-active">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">cloud_upload</span>
+<span class="text-[10px]">Upload</span>
+</div>
+<div class="flex flex-col items-center gap-1 nav-inactive">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="text-[10px]">Saved</span>
+</div>
+<div class="flex flex-col items-center gap-1 nav-inactive">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px]">Profile</span>
+</div>
+</nav>
+
+</body></html>
